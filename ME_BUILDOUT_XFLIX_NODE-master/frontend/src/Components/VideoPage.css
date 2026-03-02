@@ -1,0 +1,25 @@
+.iframe-box {
+    margin: auto;
+    margin-top: 1rem;
+    width: 85%;
+    color: #ffffff;
+  }
+  
+  .iframeStyle {
+    width: 100%;
+    height: 70vh;
+    border: 1px solid gray;
+    border-radius: 8px;
+  }
+  
+  @media screen and (max-width: 600px) {
+    .iframe-box {
+      width: 99%;
+    }
+    .iframeStyle {
+      height: 45vh;
+      border: none;
+      border-radius: 0px;
+    }
+  }
+  
